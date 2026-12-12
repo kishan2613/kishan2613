@@ -9,7 +9,7 @@ Welcome to my GitHub! 👋 <br/>
 I'm <b>Kishan Kumar</b>, a <b>Full-Stack Developer</b> & <b>App & Web Enthusiast</b> from 
 <img src="https://cdn.iconscout.com/icon/free/png-256/free-india-flag-icon-svg-download-png-32988.png?f=webp" width="13"/> <b>India</b>.
 <br/>
-Currently pursuing <b>B.Tech in Information Technology</b> (2023–2027) and actively building scalable web & AI-driven products 🚀
+Currently pursuing <b>B.Tech in Information Technology</b> (2023–2027) and actively building scalable web & AI-driven products  🚀 
 </p>
 
 ---
